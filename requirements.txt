@@ -1,0 +1,9 @@
+fastapi>=0.110
+uvicorn[standard]>=0.27
+torch>=2.2
+numpy>=1.26
+pillow>=10.0
+scikit-learn>=1.4
+pandas>=2.1
+matplotlib>=3.8
+python-multipart>=0.0.9
